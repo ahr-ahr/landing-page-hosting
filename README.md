@@ -25,6 +25,3 @@ You can preview the landing page by visiting the following link:
 ## License
 
 This project is licensed under the MIT License.
-```
-
-Now, it accurately reflects that Tailwind CSS is used, with minimal custom CSS and some JavaScript. Let me know if you need further adjustments!
